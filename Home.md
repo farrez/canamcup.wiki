@@ -2,9 +2,9 @@ Welcome to the canamcup wiki!
 
 TODOs:
 * Backend:
-** Teams
-*** Players
-** Games
-*** Scores
-** Scorecard
-** Leaderboard
+* Teams
+* Team Players
+* Games
+* Game Scores
+* Scorecard
+* Leaderboard
